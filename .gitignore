@@ -1,0 +1,52 @@
+# phpstorm project files
+.idea
+
+# visual studio code project files
+.vscode
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+/vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit itself is not needed
+phpunit.phar
+# local phpunit config
+/phpunit.xml
+
+tests/_output/*
+tests/_support/_generated
+
+#vagrant folder
+/.vagrant
+# Local configuration and source attachments
+/config/local.php
+/basic.zip
+/~$*.docx
+/.vscode/sftp.json
+/docs/~$*.docx
+
+# Private deployment backups, local test data and generated dependencies
+/.local/
+/node_modules/
+/runtime/*
+!/runtime/.gitkeep
+/ConferenceRoom_API.zip
+/ConferenceRoom_API_ready.zip
+*.zip
+*копия*.json
