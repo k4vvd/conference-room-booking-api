@@ -1,0 +1,1194 @@
+{
+  "executedAt": "2026-12-10T11:37:55.225Z",
+  "baseUrl": "https://k-kokovihin.xn--80ahdri7a.site",
+  "requests": {
+    "total": 64,
+    "pending": 0,
+    "failed": 0
+  },
+  "assertions": {
+    "total": 195,
+    "pending": 0,
+    "failed": 0
+  },
+  "failures": [],
+  "cases": [
+    {
+      "name": "Регистрация владельца — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        },
+        {
+          "name": "Возвращаются только публичные поля",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Повторная регистрация с тем же email — 409",
+      "status": 409,
+      "assertions": [
+        {
+          "name": "HTTP 409",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Некорректная регистрация — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Синтаксически некорректный JSON — 400",
+      "status": 400,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Вход владельца — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Роль регистрации user",
+          "passed": true
+        },
+        {
+          "name": "Тип токена Bearer",
+          "passed": true
+        },
+        {
+          "name": "Выдан JWT",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Вход с неверным паролем — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Вход без пароля — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Регистрация второго пользователя — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Вход второго пользователя — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Роль user",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Вход администратора — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Роль admin",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Добавление зала администратором — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        },
+        {
+          "name": "Активный зал",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Добавление второго зала — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Добавление зала обычным пользователем — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Добавление зала без токена — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Добавление зала с отрицательной вместимостью — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр списка залов гостем — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Список записей",
+          "passed": true
+        },
+        {
+          "name": "Тестовый зал есть в списке",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр выбранного зала гостем — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        },
+        {
+          "name": "Вместимость зала",
+          "passed": true
+        },
+        {
+          "name": "Путь к изображению",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр отсутствующего зала — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Некорректный тип идентификатора зала — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Неподдерживаемый метод каталога — 405",
+      "status": 405,
+      "assertions": [
+        {
+          "name": "HTTP 405",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        },
+        {
+          "name": "Заголовок Allow содержит GET и POST",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение вместимости зала — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Новая вместимость",
+          "passed": true
+        },
+        {
+          "name": "Остальные поля сохранены",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение зала без прав администратора — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение отсутствующего зала — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение активности с неверным типом — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование зала владельцем — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Положительный идентификатор",
+          "passed": true
+        },
+        {
+          "name": "Исходный статус pending",
+          "passed": true
+        },
+        {
+          "name": "Время в формате ЧЧ:ММ",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование пересекающегося интервала — 409",
+      "status": 409,
+      "assertions": [
+        {
+          "name": "HTTP 409",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование смежного интервала — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Тот же интервал в другом зале — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Время окончания раньше начала — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        },
+        {
+          "name": "Ошибка привязана к полю времени",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование отсутствующего зала — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование на прошедшую дату — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование без токена — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр собственных бронирований — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Список записей",
+          "passed": true
+        },
+        {
+          "name": "Своя запись найдена",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр своих записей вторым пользователем — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Чужие бронирования не возвращаются",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр бронирований без токена — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр бронирований с неверным JWT — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Попытка отменить чужое бронирование — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Отмена бронирования без токена — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Отмена отсутствующего бронирования — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр всех бронирований администратором — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Список записей",
+          "passed": true
+        },
+        {
+          "name": "У записи указан владелец",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр всех бронирований обычным пользователем — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Просмотр всех бронирований без токена — 401",
+      "status": 401,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Подтверждение бронирования — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Новый статус confirmed",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение статуса без прав администратора — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение статуса на недопустимое значение — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Изменение статуса отсутствующей записи — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Отмена своего бронирования — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Повторная отмена той же записи — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "У отменённой записи виден статус — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Статус cancelled сохранён",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование освободившегося времени — 201",
+      "status": 201,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Восстановление записи на занятое время — 409",
+      "status": 409,
+      "assertions": [
+        {
+          "name": "HTTP 409",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление записи обычным пользователем — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление отсутствующей записи — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление отменённого бронирования — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление бронирования смежного интервала — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление бронирования второго пользователя — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Удаление бронирования второго зала — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Деактивация зала обычным пользователем — 403",
+      "status": 403,
+      "assertions": [
+        {
+          "name": "HTTP 403",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Деактивация отсутствующего зала — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Деактивация зала администратором — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "У деактивированного зала публичный ответ 404 — 404",
+      "status": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Администратор видит деактивированный зал — 200",
+      "status": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Активность снята",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Бронирование деактивированного зала — 422",
+      "status": 422,
+      "assertions": [
+        {
+          "name": "HTTP 422",
+          "passed": true
+        },
+        {
+          "name": "Формат JSON",
+          "passed": true
+        },
+        {
+          "name": "Единый формат ошибки",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Деактивация второго зала — 204",
+      "status": 204,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        },
+        {
+          "name": "Тело ответа пустое",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "concurrency": {
+    "requests": 6,
+    "statuses": [
+      201,
+      409,
+      409,
+      409,
+      409,
+      409
+    ],
+    "image500": "passed",
+    "image501": "rejected with 422"
+  }
+}
